@@ -1,5 +1,30 @@
+[
 {
-    "hello": "hallo",
-    "goodbye": "auf wiedersehen",
-    "thank you": "danke"
+    "id": 1,
+    "english": "hello",
+    "translations": {
+        "german": "hallo",
+        "japanese": "こんにちは",
+        "korean": "안녕하세요",
+        "spanish": "hola"
+    }
+},{
+    "id": 2,
+    "english": "goodbye",
+    "translations": {
+        "german": "auf wiedersehen",
+        "japanese": "arrigatto",
+        "korean": "??",
+        "spanish": "?"
+    }
+},{
+    "id": 3,
+    "english": "thank you",
+    "translations": {
+        "german": "danke",
+        "japanese": "?",
+        "korean": "?",
+        "spanish": "?"
+    }
 }
+]
